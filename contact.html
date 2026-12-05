@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Liên hệ Nếp Nhà — gửi một lời nhắn nhỏ hoặc ghé thăm góc bếp ấm mỗi ngày.">
+  <title>Nếp Nhà — Liên hệ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Nếp Nhà</a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gallery.html">Thư viện</a></li>
+          <li><a href="contact.html" aria-current="page">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-head container" aria-labelledby="contact-title">
+      <h1 id="contact-title">Liên hệ</h1>
+      <p>Bạn có một câu chuyện nhỏ muốn chia sẻ? Hãy để lại lời nhắn cho Nếp Nhà nhé.</p>
+    </section>
+
+    <div class="contact-layout container">
+      <form action="#" method="post">
+        <label for="name">Họ và tên</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+
+        <label for="message">Lời nhắn</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Gửi lời nhắn</button>
+      </form>
+
+      <figure class="contact-figure">
+        <img src="images/tra.svg" alt="Ấm trà màu gạch và tách trà trên bàn gỗ">
+        <figcaption>Mời bạn một tách trà!</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nếp Nhà</p>
+      <p>Email: <a href="mailto:hello@nepnha.vn">hello@nepnha.vn</a></p>
+    </div>
+  </footer>
+</body>
+</html>

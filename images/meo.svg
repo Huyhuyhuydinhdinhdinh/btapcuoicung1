@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f2e8d5"/>
+  <ellipse cx="200" cy="238" rx="155" ry="42" fill="#e7d7bb" stroke="#d3bf9f" stroke-width="3"/>
+  <ellipse cx="200" cy="238" rx="120" ry="28" fill="none" stroke="#d3bf9f" stroke-width="2"/>
+  <path d="M318 188h44l-6 32h-32z" fill="#d98e5f" stroke="#2e3a33" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M340 186c-2-20-14-28-26-32M340 186c4-18 14-24 24-26" fill="none" stroke="#3f5a4a" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="314" cy="150" rx="11" ry="18" fill="#6f8f6a" transform="rotate(-28 314 150)"/>
+  <ellipse cx="366" cy="156" rx="11" ry="18" fill="#7fa077" transform="rotate(24 366 156)"/>
+  <path d="M280 222c38 0 52-30 28-52" fill="none" stroke="#2e3a33" stroke-width="22" stroke-linecap="round"/>
+  <path d="M280 222c38 0 52-30 28-52" fill="none" stroke="#d9a566" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="205" cy="205" rx="88" ry="55" fill="#d9a566" stroke="#2e3a33" stroke-width="4"/>
+  <path d="M228 172c10 12 10 30 0 42M252 184c8 10 8 22 0 32" fill="none" stroke="#c08a4e" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="106,150 112,112 142,138" fill="#d9a566" stroke="#2e3a33" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="146,136 174,110 180,148" fill="#d9a566" stroke="#2e3a33" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="118,138 122,122 134,136" fill="#d98e5f"/>
+  <polygon points="156,135 170,121 172,140" fill="#d98e5f"/>
+  <circle cx="138" cy="178" r="44" fill="#d9a566" stroke="#2e3a33" stroke-width="4"/>
+  <path d="M116 178q8 8 16 0M146 178q8 8 16 0" fill="none" stroke="#2e3a33" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="135,190 145,190 140,196" fill="#2e3a33"/>
+  <path d="M128 200h-18M130 205h-16M152 200h18M150 205h16" stroke="#2e3a33" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="176" cy="230" rx="19" ry="10" fill="#e5b97c" stroke="#2e3a33" stroke-width="3"/>
+  <ellipse cx="144" cy="236" rx="17" ry="9" fill="#e5b97c" stroke="#2e3a33" stroke-width="3"/>
+</svg>
