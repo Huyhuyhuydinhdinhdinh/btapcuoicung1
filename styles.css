@@ -224,11 +224,37 @@ img:hover {
   color: #4f5d54;
 }
 
+.gallery-preview {
+  display: flex;
+  align-items: flex-end;
+  min-height: 320px;
+  margin-bottom: 24px;
+  padding: 24px;
+  overflow: hidden;
+  background-color: #25312b;
+  background-image: url("images/nha.svg");
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #ded2bf;
+  border-radius: 16px;
+  box-shadow: inset 0 -160px 120px -80px rgba(37, 49, 43, 0.85),
+    0 4px 12px rgba(37, 49, 43, 0.08);
+  color: #fffaf2;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   padding-bottom: 56px;
+}
+
+.gallery-link {
+  display: block;
+  border-radius: 14px;
 }
 
 .gallery figure {
